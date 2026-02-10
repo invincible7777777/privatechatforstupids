@@ -1,0 +1,139 @@
+{
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Nunito, sans-serif",
+        "weights": ["700", "800"],
+        "usage": "App titles, modal headers, game scores, anniversary counter"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "weights": ["400", "500", "600"],
+        "usage": "Chat messages, input text, settings, timestamps"
+      }
+    },
+    "scale": {
+      "h1": "text-3xl md:text-4xl font-extrabold tracking-tight",
+      "h2": "text-2xl font-bold",
+      "h3": "text-xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "caption": "text-xs text-muted-foreground"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#D946EF",
+      "secondary": "#8B5CF6",
+      "background_light": "#FDF4FF",
+      "background_dark": "#2E1065",
+      "potato": "#EAB308",
+      "tomato": "#EF4444",
+      "text_dark": "#1F2937",
+      "text_light": "#F9FAFB"
+    },
+    "gradients": {
+      "brand": "bg-gradient-to-r from-fuchsia-500 to-violet-600",
+      "chat_bubble_me": "bg-gradient-to-br from-fuchsia-500 to-pink-500",
+      "chat_bubble_partner": "bg-white dark:bg-slate-800"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "error": "#EF4444",
+      "warning": "#F59E0B",
+      "info": "#3B82F6"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_4px_12px_rgba(0,0,0,0.05)]",
+      "glow": "shadow-[0_0_15px_rgba(217,70,239,0.5)]",
+      "card": "shadow-lg ring-1 ring-black/5"
+    },
+    "borders": {
+      "radius": "rounded-2xl",
+      "width": "border",
+      "color": "border-pink-200 dark:border-violet-800"
+    },
+    "glassmorphism": {
+      "overlay": "bg-white/80 dark:bg-black/60 backdrop-blur-md border border-white/20"
+    }
+  },
+  "components": {
+    "ChatBubble": {
+      "style": "rounded-2xl p-3 max-w-[80%] shadow-sm relative",
+      "variants": {
+        "me": "bg-gradient-to-br from-fuchsia-500 to-pink-500 text-white rounded-br-none",
+        "partner": "bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-100 dark:border-slate-700 rounded-bl-none"
+      }
+    },
+    "InputArea": {
+      "style": "fixed bottom-0 left-0 right-0 p-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-pink-100 dark:border-slate-800 flex items-center gap-2 z-50"
+    },
+    "AnniversaryCounter": {
+      "style": "text-center py-4 bg-white/50 dark:bg-black/20 backdrop-blur-sm sticky top-0 z-40 border-b border-white/10"
+    },
+    "GameCard": {
+      "style": "aspect-square rounded-3xl bg-white dark:bg-slate-800 shadow-xl flex flex-col items-center justify-center gap-4 hover:scale-105 transition-transform cursor-pointer border-2 border-transparent hover:border-fuchsia-400"
+    }
+  },
+  "layout": {
+    "container": "max-w-md mx-auto min-h-screen bg-pink-50 dark:bg-slate-950 relative overflow-hidden shadow-2xl",
+    "spacing": {
+      "page_padding": "p-4",
+      "section_gap": "gap-6",
+      "chat_gap": "gap-3"
+    },
+    "grid": "grid grid-cols-1"
+  },
+  "motion": {
+    "guidelines": "Use framer-motion for all interactions. Messages should slide up and fade in. Hearts should float up.",
+    "transitions": {
+      "default": "transition-all duration-300 ease-out",
+      "bounce": "type: 'spring', stiffness: 300, damping: 20"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "avatar_potato",
+        "url": "https://images.unsplash.com/photo-1742837234529-ddd1badd98ea?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Cute positive potato illustration for Potato user avatar"
+      },
+      {
+        "category": "avatar_tomato",
+        "url": "https://images.unsplash.com/photo-1611085667203-7efa7c067bce?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Creative tomato doodle for Tomato user avatar"
+      },
+      {
+        "category": "background_texture",
+        "url": "https://images.unsplash.com/photo-1726987269659-e601f4022903?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Pink and purple grunge texture for app background (use with low opacity overlay)"
+      }
+    ],
+    "icons": "Use lucide-react for UI icons (Heart, Send, Gamepad, Settings, etc.)"
+  },
+  "tech_stack": {
+    "frontend": "React, Tailwind CSS, Framer Motion, Lucide React",
+    "ui_lib": "Shadcn UI (customized)",
+    "backend": "Node.js, Express, Socket.IO",
+    "database": "Firebase Firestore"
+  },
+  "instructions_to_main_agent": [
+    "Implement a 'Login' screen that simply asks 'Who are you?' with two big buttons: Potato (Yellow) and Tomato (Red).",
+    "The main chat view must be the home screen after login.",
+    "Use the 'background_texture' image as a fixed background with 'bg-cover' and an overlay of 'bg-white/90 dark:bg-slate-950/90' to ensure text readability.",
+    "The 'Anniversary Counter' should be prominent but elegant at the top of the chat.",
+    "Mini-games (Tic Tac Toe, RPS) should open in a drawer or modal over the chat, not navigate away.",
+    "Implement 'Heart Explosion' animation when the heart button is clicked.",
+    "Ensure the app is installable (PWA) with a manifest.json.",
+    "Use 'sonner' for notifications (e.g., 'Potato sent a photo!')."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic gradients. Use the specified 'brand' gradient.",
+    "Ensure all interactive elements have 'data-testid'.",
+    "Use 'Nunito' for all headings to maintain the playful/romantic vibe.",
+    "Never use pure black (#000000). Use slate-950 or violet-950.",
+    "Add micro-interactions to every button (scale down on click).",
+    "Respect the 'Potato' vs 'Tomato' color coding throughout the app."
+  ]
+}

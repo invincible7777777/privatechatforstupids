@@ -1,0 +1,27 @@
+{
+  "short_name": "Potato & Tomato",
+  "name": "Potato & Tomato - Private Chat",
+  "description": "Our private romantic chat space",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#d946ef",
+  "background_color": "#fdf4ff",
+  "orientation": "portrait"
+}
